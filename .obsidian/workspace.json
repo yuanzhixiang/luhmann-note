@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "7214e1434e203946",
+    "type": "split",
+    "children": [
+      {
+        "id": "24f3e51d3e98e934",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1f6083f287debd6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1.5A1c 依循黑格尔传统 把“民族 国家”理解为一种精神现实.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.5A1c 依循黑格尔传统 把“民族 国家”理解为一种精神现实"
+            }
+          },
+          {
+            "id": "08aee367bcd6b839",
+            "type": "leaf",
+            "state": {
+              "type": "zk-index-type",
+              "state": {},
+              "icon": "ghost",
+              "title": "zk-index-graph"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "45af67853deb4c65",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f9911b44535263d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "636b2e53022cad5f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8f9f60e3b65ba393",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dd99073d1f2f5e81",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ab3bbd66c0c1161c",
+    "type": "split",
+    "children": [
+      {
+        "id": "db4a014c0776969a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a564ee79dac1e54",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1.5A1d.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 1.5A1d"
+            }
+          },
+          {
+            "id": "541fd7986a94414d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1.5A1d.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 1.5A1d"
+            }
+          },
+          {
+            "id": "19ee73fff92578a4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6d807b9c7451c7a3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1.5A1d.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 1.5A1d"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "zettelkasten-navigation:open zk-index-graph": false,
+      "zettelkasten-navigation:open zk-local-graph": false
+    }
+  },
+  "active": "08aee367bcd6b839",
+  "lastOpenFiles": [
+    "1.5A1c1 团体人格（协会人格）学说与其批评.md",
+    "1.5A1d.md",
+    "1.5Aa1.md",
+    "1.5A1c2.md",
+    "1.5A1c3 英国的黑格尔主义与“群体精神”.md",
+    "Untitled.base",
+    "1 群体的一体性与统一化（一般论）（国家）.md",
+    "1.1 爱是可以被组织起来的.md",
+    "1.1a 一体性.md",
+    "1.1a.a.md",
+    "1.1b 相关性图式与各种“一体性（统一）”类型之间是怎样的关系？.md",
+    "1.1c 意义的基础性描述框架.md",
+    "1.1d.md",
+    "1.2 社会的理性主义中的“自由”问题.md",
+    "1.2a.md",
+    "1.2b 关于“相等 同一”的领悟形式——参见 胡塞尔《经验与判断》p382.md",
+    "1.2c 在同类性中的统一——大概是最古老的统一类型.md",
+    "1.3 欢笑的来源.md",
+    "1.3a 意志（领域）的边界.md",
+    "1.3b “成为具有约束力（规范化）的边界”.md",
+    "1.4.md",
+    "1.5 对以往解法的批评.md",
+    "1.5A 对“历史式（历史学式）理解”的批评.md",
+    "1.5A1 这些学说的理论与拥护者.md",
+    "1.5A1a 卢梭.md",
+    "1.5A1a1.md",
+    "1.5A1b 博桑奎（Bosanquet）.md"
+  ]
+}
